@@ -123,7 +123,17 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="BTL_DSA_Maximum_Subarray.cpp" />
+    <ClCompile Include="algorithms\brute_force.cpp" />
+    <ClCompile Include="algorithms\divide_conquer.cpp" />
+    <ClCompile Include="algorithms\kadane.cpp" />
+    <ClCompile Include="algorithms\prefix_sum.cpp" />
+    <ClCompile Include="BTL_DSA_Maximum_Subarray.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="tests\correctness_test.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="algorithms\algorithms.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
